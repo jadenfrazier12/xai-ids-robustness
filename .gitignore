@@ -1,0 +1,24 @@
+﻿# XAI-IDS Robustness: Adversarial Evaluation & Explanation Stability in PyTorch
+
+A PyTorch benchmark evaluating white-box evasion attacks (**FGSM**, **PGD**), **adversarial training**, and **Integrated Gradients explanation stability** on network intrusion detection (KDD Cup 99).
+
+## Key Features
+- **Custom PyTorch Pipeline:** End-to-end preprocessing, `DataLoader` setup, and MLP classifier.
+- **From-Scratch White-Box Attacks:** FGSM and PGD implemented directly with `torch.autograd`.
+- **Adversarial Defense:** PGD-based adversarial training loop.
+- **Explainability Stress Test:** Measures feature attribution drift under attack using Captum Integrated Gradients.
+
+## Results
+<!-- Paste the Markdown table and Explanation Stability output from main.py here -->
+
+![Robustness Curve](results/robustness_curve.png)
+
+## Quickstart
+```bash
+pip install -r requirements.txt
+python main.py
+
+@'
+.venv/
+__pycache__/
+*.pyc
